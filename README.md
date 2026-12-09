@@ -80,7 +80,7 @@ Both students collaborated on the presentation structure, examples and final rev
 
 ## Video Recording
 
-- **YouTube presentation:** To be added after recording.
+- **YouTube presentation:** https://www.youtube.com/watch?v=lS2DWNWnc2A .
 
 ## References
 
