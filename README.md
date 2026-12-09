@@ -2,70 +2,93 @@
 
 ## Course Information
 
-**Course:** Team Project – IT  
-**Presentation Track:** Basic (3.0–3.5)  
-**Topic:** Angular Fundamentals and Angular Frontend with a Java REST Backend
+- **Course:** Team Project – IT
+- **Presentation Track:** Basic (3.0–3.5)
+- **Academic Year:** 2026/2027
+- **Presentation Topic:** Angular Fundamentals and Angular Frontend with a Java REST Backend
 
 ## Authors
 
-| Student ID | GitHub Account | Assigned Topic |
+| Student ID | Name | Assigned Topic |
 |---|---|---|
-| 72708 | [TommasoFilippo72708](https://github.com/TommasoFilippo72708) | A02 – Angular Frontend with a Java REST Backend |
-| 73166 | [vistula-team-project-73166](https://github.com/vistula-team-project-73166) | B06 – Angular Fundamentals |
+| 72708 | Tommaso Filippo | A02 – Angular Frontend with a Java REST Backend |
+| 73166 | Konstantinos Voutskoglou | B06 – Angular Fundamentals |
 
 ## Presentation Overview
 
-This presentation combines two related topics: Angular Fundamentals and Angular Frontend with a Java REST Backend.
+This team presentation combines two related topics: Angular Fundamentals and Angular Frontend with a Java REST Backend.
 
 It introduces the Angular framework and explains how Angular applications communicate with Java backend services through REST APIs.
 
-The presentation focuses on the theoretical concepts, architecture, examples and typical development workflow.
+The presentation focuses on theoretical concepts, application architecture, practical code examples and common development practices.
 
 ## Learning Objectives
 
 After completing this presentation, viewers should be able to:
 
-- Understand the basic architecture of modern web applications.
+- Understand the client–server architecture of modern web applications.
 - Explain the purpose and main features of Angular.
-- Understand Angular components, templates, services and routing.
-- Explain the role of REST APIs in web application development.
-- Understand how an Angular frontend communicates with a Java REST backend.
-- Recognise the basic HTTP methods and JSON data exchange.
+- Understand Angular components, templates, data binding, services and routing.
+- Explain REST APIs and resource-oriented URLs.
+- Identify common HTTP methods and status codes.
+- Understand JSON as a data exchange format.
+- Describe how Angular HttpClient communicates with a Java REST backend.
+- Recognise common integration errors and development best practices.
 
 ## Presentation Contents
 
-1. Introduction to Web Applications
-2. Angular Fundamentals
-3. Angular Components and Templates
-4. Services and Dependency Injection
-5. Angular Routing
-6. Introduction to REST APIs
-7. HTTP Methods and JSON
-8. Communication Between Angular and a Java REST Backend
-9. Examples and Application Architecture
-10. Summary and Conclusions
+1. Introduction to web applications
+2. Client–server architecture
+3. Angular fundamentals
+4. Components and templates
+5. Data binding and directives
+6. Services and dependency injection
+7. Angular routing
+8. REST API concepts
+9. Resource-oriented URLs and CRUD operations
+10. HTTP methods and status codes
+11. JSON data format
+12. Java backend and Spring Boot
+13. Angular and Java REST API integration
+14. Common errors and good practices
+15. Advantages and limitations of the architecture
+16. Summary and references
+
+## Presentation File
+
+- **PowerPoint:** [angular-java-rest-presentation.pptx](./angular-java-rest-presentation.pptx)
+
+The presentation is provided in editable PPTX format and includes speaker notes.
 
 ## Individual Contributions
 
-**Student 72708:** Angular frontend and Java REST backend integration, REST API concepts and communication architecture.
+### Tommaso Filippo – Student ID 72708
 
-**Student 73166:** Angular fundamentals, components, templates and core framework concepts.
+- Angular frontend concepts and fundamentals.
+- Components, templates, data binding and routing.
+- Angular services and frontend architecture.
+- Preparation of presentation materials.
 
-Both students collaborate on the presentation structure, final materials and recording.
+### Konstantinos Voutskoglou – Student ID 73166
 
-## Presentation Materials
+- Java backend and REST API concepts.
+- HTTP communication and JSON data exchange.
+- Spring Boot examples and backend architecture.
+- Preparation of presentation materials.
 
-- **PowerPoint:** To be added.
-- **YouTube Recording:** To be added.
+Both students collaborated on the presentation structure, examples and final review.
+
+## Video Recording
+
+- **YouTube presentation:** To be added after recording.
 
 ## References
 
 - [Angular Official Documentation](https://angular.dev/)
-- [Angular Tutorials](https://angular.dev/tutorials)
-- [Spring Boot Official Documentation](https://docs.spring.io/spring-boot/)
-- [MDN – HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
-- [MDN – REST](https://developer.mozilla.org/en-US/docs/Glossary/REST)
+- [Spring Boot Official Documentation](https://docs.spring.io/spring-boot/index.html)
+- [MDN – HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+- [MDN – JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 
----
+## Repository
 
-*Course presentation prepared by students 72708 and 73166.*
+This repository contains the shared team presentation materials for the Team Project – IT course at Vistula University.
